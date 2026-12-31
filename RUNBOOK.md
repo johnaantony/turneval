@@ -116,7 +116,7 @@ happy-path               FAIL      8     5      n/a  wrong_arguments,dead_air
 
 That row is the first real call this harness ever scored. The agent said
 "booked for September 1st" and wrote 2023-09-01; the
-[README](README.md#what-the-first-real-call-caught) has the whole story. The
+[README](README.md#what-the-first-test-call-caught) has the whole story. The
 run file in `results/` holds every check with its expected and actual value.
 
 **Done when:** every call is in a scored run.

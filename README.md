@@ -22,9 +22,9 @@ never surface.
 
 Not an engineer? Start with [GUIDE.md](GUIDE.md), the plain-language version.
 
-## What the first real call caught
+## What the first test call caught
 
-The first real call ran on 2026-10-30: the `happy-path` scenario, a caller
+The first test call ran on 2026-10-30: the `happy-path` scenario, a caller
 booking Tuesday, September 1st at 3 PM for Dana Whitfield. From the trace:
 
 ```
@@ -184,8 +184,8 @@ on every reinstall, so the Makefile sidesteps it entirely.
 
 ## Status
 
-The first real call was scored on 2026-10-30 (above). Running the full scenario
-set on real calls is next. Built and tested: the agent, the trace recorder, the
+The first test call was scored on 2026-10-30 (above). Running the full scenario
+set as test calls is next. Built and tested: the agent, the trace recorder, the
 eight scenarios, three-layer scoring, the layer-3 outcome log, and the
 ForwardEval projection. Planned after that: a comparison gate for model swaps
 (hold the agent constant, change one stage, and list exactly which calls
