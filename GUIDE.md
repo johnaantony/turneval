@@ -21,7 +21,7 @@ And you have to answer it with something better than "the demo went well."
 ## The problem, honestly stated
 
 An agent can sound perfect and still fail the customer. We know because it happened
-to us on our very first real call.
+to us on our very first test call.
 
 Our own booking agent took a call. The caller asked for an appointment on
 "Tuesday, September 1st." The agent answered, warmly and confidently:
